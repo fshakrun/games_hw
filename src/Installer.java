@@ -3,7 +3,8 @@ import java.io.FileWriter;
 import java.io.IOException;
 
 public class Installer {
-    public static void main(String[] args) {
+
+    public static void install() {
 
         String installPath = "C:\\Users\\admin\\IdeaProjects";
         StringBuilder log = new StringBuilder();
@@ -70,4 +71,7 @@ public class Installer {
 
         System.out.println("Установка завершена!");
     }
+
+
 }
+
