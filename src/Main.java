@@ -6,7 +6,8 @@ import java.util.zip.ZipOutputStream;
 public class Main {
 
     public static void main(String[] args) {
-
+        
+        Installer.install();
         String saveGamesPath = "C:\\Users\\admin\\IdeaProjects\\savegames\\";
 
         // 1. 3 Экземпляра класса
